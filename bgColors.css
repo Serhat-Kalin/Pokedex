@@ -1,0 +1,151 @@
+.generatedPokemon.bgColorYellow h2,
+.generatedPokemon.bgColorYellow h3,
+.generatedPokemon.bgColorYellow h4 {
+    color: black;
+}
+
+.generatedPokemon.bgColorLightGreen h2,
+.generatedPokemon.bgColorLightGreen h3,
+.generatedPokemon.bgColorLightGreen h4 {
+    color: black;
+}
+
+.bgColorBrown .NumberNameAndCloseButton .numberSpan,
+.bgColorBrown .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: #8ba9ff;
+}
+
+.bgColorLightGreen .NumberNameAndCloseButton .numberSpan,
+.bgColorLightGreen .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: white;
+}
+
+.bgColorPurple .NumberNameAndCloseButton .numberSpan,
+.bgColorPurple .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: #ffffff;
+}
+
+.bgColorPink .NumberNameAndCloseButton .numberSpan,
+.bgColorPink .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: #8ba9ff;
+}
+
+.bgColorRed .NumberNameAndCloseButton .numberSpan,
+.bgColorRed .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: silver;
+}
+
+.bgColorBlue .NumberNameAndCloseButton .numberSpan,
+.bgColorBlue .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: silver;
+}
+
+.bgColorGrey .NumberNameAndCloseButton .numberSpan,
+.bgColorGrey .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: silver;
+}
+
+.bgColorYellow .NumberNameAndCloseButton .numberSpan,
+.bgColorYellow .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: black;
+}
+
+.bgColorDefault .NumberNameAndCloseButton .numberSpan,
+.bgColorDefault .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: silver;
+}
+
+.bgColorGreen .NumberNameAndCloseButton .numberSpan,
+.bgColorGreen .NumberNameAndCloseButton .fullscreenNameSpan {
+    color: silver;
+}
+
+.bgColorBrown {
+   background: linear-gradient(
+    0deg,
+    rgb(91, 58, 41) 0%,
+    rgb(13 13 13) 50%,
+    rgb(91, 58, 41) 100%
+);
+}
+
+.bgColorPink {
+   background: linear-gradient(
+    0deg,
+    rgb(177, 2, 200) 0%,
+    rgb(255, 177, 246)50%,
+    rgb(177, 2, 200) 100%
+);
+}
+
+.bgColorDefault {
+    background: linear-gradient(
+    0deg,
+    rgb(0 0 0) 0%,
+    rgb(81 75 120) 50%,
+    rgb(0 0 0) 100%
+);
+}
+
+.bgColorGreen {
+    background: linear-gradient(
+    0deg,
+    rgb(8, 98, 3) 0%,
+    rgb(136, 223, 137) 50%,
+    rgb(8, 98, 3) 100%
+);
+}
+
+.bgColorRed {
+    background: linear-gradient(
+    0deg,
+    rgba(155 0 0) 0%,
+    rgba(218 172 155) 50%,
+    rgba(255 0 0) 100%
+);
+}
+
+.bgColorBlue {
+    background: linear-gradient(
+    0deg,
+    rgba(28 63 188) 0%,
+    rgba(196 211 230) 50%,
+    rgba(28 63 188) 100%
+);
+}
+
+.bgColorLightGreen {
+    background: linear-gradient(
+    0deg,
+    rgb(45 112 41) 0%,
+    rgb(223 255 223) 50%,
+    rgb(10 173 0) 100%
+);
+}
+
+.bgColorGrey {
+    background: linear-gradient(
+    0deg,
+    rgb(63, 62, 62) 0%,
+    rgb(169, 169, 169) 50%,
+    rgb(63, 62, 62) 100%
+);
+}
+
+.bgColorPurple {
+    background: linear-gradient(
+    0deg,
+    rgb(160, 32, 240) 0%,
+    rgb(55 7 49)50%,
+    rgb(160, 32, 240) 100%
+);
+}
+
+.bgColorYellow {
+    background: linear-gradient(
+    0deg,
+    rgb(248, 208, 48, 1) 0%,
+    rgb(255 248 221) 50%,
+    rgb(248, 208, 48, 1) 100%
+);
+}

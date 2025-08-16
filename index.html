@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PokéDex</title>
+    <link rel="icon" href="./icons/pokeball.jpg">
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="./pokeBallSpinner.css">
+    <link rel="stylesheet" href="./bgColors.css">
+    <script src="./script.js"></script>
+    <script src="./htmlTemplate.js"></script>
+    <script src="./bgColors.js"></script>
+</head>
+<body onload="init()">
+
+    <header class="header" id="header">
+        <div
+        class="pokeBallinHeader">
+            <img src="./icons/pokeball.ico" alt="">
+        </div>
+<div class="h1InHeader">
+    <h1>Serhat's PokéDex</h1>
+</div>
+<div class="gulrakInHeader">
+    <img src="./icons/glurak.png" alt="">
+</div>
+    </header>
+
+    <div class="backgroundBlur" id="backgroundBlur"></div>
+
+    <div class="ballWrapper" id="ballWrapper">
+        <div class="ball"></div>
+    </div>
+
+    <div class="inputDiv">
+        <input class="searchInput" id="inputId" type="text" placeholder="...search for Pokémon" oninput="search()">
+    </div>
+
+    <div class="contentCSS" id="content"></div>
+
+    <div class="getMoreBTNcontainer" id="getMoreBTN"><button class="getMoreBTN" onclick="getMore()">get more Pokémon's</button></div>
+
+    <div class="fullScreenContainer d-none" id="fullScreenContainer"></div>
+
+    
+</body>
+</html>
